@@ -74,4 +74,4 @@ Intendet use: You have an EPUB file created with WebToEpub which contains Chapte
 
 ## Edit Metadata
 
-Shows Metadata from the Epub with the option the Edit the Metadata.
+Shows Metadata from the Epub with the option to Edit the Metadata.
