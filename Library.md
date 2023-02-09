@@ -61,15 +61,15 @@ Intendet use: You have an EPUB file created with WebToEpub which contains Chapte
 6. Click on "Advanced Options" and check "Include in Reading List".
 7. Click "Pack EPUB" and save it. (You can delete the one Chapter EPUB immeditly)
 8. Close WebToEpub tab.
-9. now you can use the Library like it is described [here](## Add to Library)
+9. now you can use the Library like it is described [here](#add-to-library)
 
 ## Add Chapter from different EPUB
 
 Intendet use: You have an EPUB file created with WebToEpub which contains Chapters 1-100 and another EPUB with Chapters 101-200.
 
-1. [Upload Epub](### Upload Epub) wiht the Chapters 1-100
+1. [Upload Epub](#upload-epub) wiht the Chapters 1-100
 2. Click on "Add Chapter from different EPUB" and choose the EPUB file with the chapters 101-200.
-3. Click on [Download EPUB](## Download EPUB) and Download the EPUB with Chapter 1-200.
+3. Click on [Download EPUB](#download-epub) and Download the EPUB with Chapter 1-200.
 4. If you want to keep the EPUB in the Library don forget the steps from [Upload Epub](### Upload Epub) which set the reading List to the right Chapter.
 
 ## Edit Metadata
