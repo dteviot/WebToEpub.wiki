@@ -33,7 +33,15 @@ git fetch upstream
 
 https://github.com/user-attachments/assets/efddc839-d452-47dc-bbce-04e154edabbd
 
-4. run `npm install` & `npm run lint` to check if everything works
+
+4. Set git credentials `git push` will prompt an login screen.
+5. Set name and email
+```
+git config --global user.name "<your name>"
+git config --global user.email "<your email>"
+```
+5. run `npm install` & `npm run lint` to check if everything works
+
 
 ## Creating changes
 ### Create new branch
@@ -47,4 +55,35 @@ git checkout -b <new_branch_name> upstream/ExperimentalTabMode
 ```
 In the video the Visual Studio Code gui is used to create the new branch.
 
-Missing content...
+https://github.com/user-attachments/assets/8274a97a-d092-41fb-a578-390103daeb0f
+
+### Make your changes
+Example: (Doesn't really create a new parser)
+
+https://github.com/user-attachments/assets/4e8342f0-b0d8-4fb3-a430-9ce91945ed92
+
+### Test your changes and fix errors
+`npm run lint` can give errors that need to be fixed before they are accepted.
+
+https://github.com/user-attachments/assets/c8937623-03e1-486a-8b5e-f54be4b445ce
+
+### Publish your changes/ branch
+Only commit the changes you made not files that got automatically created from npm.
+```
+git add <your_changed_fiels>
+git commit -m "<commit message>"
+```
+example:
+```
+git add plugin/js/parsers/xyParser.js
+git add plugin/popup.html
+git commit -m "Add xyParser"
+git push
+```
+https://github.com/user-attachments/assets/8a43a889-d27f-488d-bcdf-7a4a7b2515df
+
+### Create Pull request
+
+https://github.com/user-attachments/assets/1fa32a93-8240-4a5a-95ac-2c890dc3e312
+
+
