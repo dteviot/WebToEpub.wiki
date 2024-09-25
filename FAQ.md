@@ -152,12 +152,14 @@ ToDo - include special case of EPUB that has multiple sites with different forma
 ## Solutions to site issues that require special coding
 |Problem|See Parser|
 | --- | --- |
-|Site does not use UTF8 encoding or inform of coding used|69shu|
+|Site does not use UTF8 encoding or inform of coding used|[69shuParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/69shuParser.js)|
 |Each chapter spans multiple HTML pages|[YushuboParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/YushuboParser.js)|
-|Chapters "links" in Table of Contents (ToC) are not hyperlinks|ArchiveOfOurOwn|
-|Walk multiple ToC pages to get all Chapters|BabelChain, Scribblehub|
-|ToC requires REST call(s) to list all chapters|GravityTales, Lnmtl|
+|Chapters "links" in Table of Contents (ToC) are not hyperlinks|[ArchiveOfOurOwnParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/ArchiveOfOurOwnParser.js)|
+|Walk multiple ToC pages to get all Chapters|[ScribblehubParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/ScribblehubParser.js)|
+|Chapters "links" in Table of Contents (ToC) are not hyperlinks|[ArchiveOfOurOwnParser.js]|
+|ToC requires REST call(s) to list all chapters|[NovelsectParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/NovelsectParser.js)|
 |ToC across multiple HTML pages|AsianHobbyist, Novelfull, Shinsori, ZenithNovels|
+|Assemble chapter content from JSON|[NovelsectParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/NovelsectParser.js)|
 
 # Support latest Firefox for Android
 
