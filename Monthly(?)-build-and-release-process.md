@@ -14,4 +14,15 @@ See https://github.com/dteviot/WebToEpub/issues/1410 for more details
 
 ## Notes
 1. Try to release on last weekend of each month
+
+## Major/Minor/Dev
+The difference between Major and Minor are that changes are "big" and "not backwards-compatible" i would focus on "not backwards-compatible"
+The only not "not backwards-compatible" updates i can think of are if the min_browser_version gets increased.
+Tldr.:
+milestone.majore.minor.dev
+
+milestone: Maybe if the UI completely changes.
+majore: if the min_browser_version gets increased or other permissions are needed.
+minore: normal updates  (i.e. Monthly)
+dev: after each push to experimental
    
