@@ -163,7 +163,7 @@ ToDo - include special case of EPUB that has multiple sites with different forma
 
 # Support latest Firefox for Android
 
-At time of writing (2021-01-14), WebToEpub did not work with latest version of Firefox for Android. This is because Mozilla decided that extensions are too big a security risk. They changed the Standard version of Firefox for Android so it no longer support extentions. Except for a small number that Mozilla hand verified. To run extensions, you need to run the Nightly version of Firefox for Android.
+At time of writing (2024-11-25), Firefox for Android is supported.
 
 # Add ability to reduce speed that WbeToEpub fetches pages
 
