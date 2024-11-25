@@ -38,25 +38,26 @@ Install FFUpdater from F-Droid
 Install Firefox Browser via FFUpdater
 
 In the BlueStacks App Player go to Settings (CTR+Shift+I) -> Advanced
-Enable Android Debug Bridge (ADB)
+* Enable Android Debug Bridge (ADB)
 
 Open Firefox-Android -> Settings -> About Firefox
-Click the Firefox symbol 5 times to activate the debug menu
-Go back to Settings and enable "Remote debugging via USB"
+* Click the Firefox symbol 5 times to activate the debug menu
+* Go back to Settings and enable "Remote debugging via USB"
 
 Open Firefox (Not Firefox-Android) and go to "about:debugging" 
-Enable USB Devices
-On the left side should be a Smartphone with the Option to Connect
-Click "Connect"
-Click the smartphone
+* Enable USB Devices
+* On the left side should be a Smartphone with the Option to Connect
+* Click "Connect"
+* Click the smartphone
 
 Go to the WebToEpub folder and run "npm run lint"
-unzipp the newest WebToEpub.X.X.X.X.xpi build in the eslint folder
-Go in the unzipped folder and run the following commands
-adb devices
+* unzipp the newest WebToEpub.X.X.X.X.xpi build in the eslint folder
+* Go in the unzipped folder and run the following commands
+* adb devices
 
 Than run the following command and change XXX to the name returned by "adb devices"
-web-ext run -t firefox-android --adb-device XXX
+* web-ext run -t firefox-android --adb-device XXX
 
 WebToEpub is now loaded on the Firefox-Android browser and can be used.
+
 In Firefox (Not Firefox-Android) and go to "about:debugging" and click Inspect on WebToEpub to debug problems. 
