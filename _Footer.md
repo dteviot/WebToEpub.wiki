@@ -1,0 +1,1 @@
+Please add a function to convert websites having anti-copy measures
