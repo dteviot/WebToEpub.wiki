@@ -17,6 +17,7 @@ If Checked less tags get extracted from novelupdates.com and wlnupdates.com.
 
 ## Custom Filename
 You can define with placeholders how the Filename gets constructed.
+
 The placeholder:
 
 `%Title%`, `%Author%`, `%Language%`, `%Filename%`
