@@ -15,6 +15,18 @@ If Checked WebToEpub tries to find Additional Metadata e.g. Tags and Description
 
 If Checked less tags get extracted from novelupdates.com and wlnupdates.com.
 
+## Custom Filename
+You can define with placeholders how the Filename gets constructed.
+The placeholder:
+
+`%Title%`, `%Author%`, `%Language%`, `%Filename%`
+
+`%URL_hostname%`: Is the [hostname](https://developer.mozilla.org/en-US/docs/Web/API/URL/hostname) of the Starting URL
+
+`%Chapters_Count%`: This is the total chapters count
+
+`%Chapters_Downloaded%`: This is the number of chapters downloaded
+
 ## Theme
 
 You can change the Theme from WebToEpub ("Always Light Mode", "Always Dark Mode", "Use current OS selection"). The default is "Use current OS selection".
