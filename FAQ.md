@@ -172,3 +172,27 @@ A couple of sites do rate limiting. That is, when they detect a browser making a
 # Please add support for getting chapter list from NovelUpdates
 
 The NovelUpdate site owners have told me not to do this. So, sorry, I can’t do this.
+
+# Request to decrypt/descramble text for sites (e.g. [ChrysanthemumGarden](https://chrysanthemumgarden.com/), Dragontea ink)
+
+Sorry, doing that would violate Googles Term's of Use and have WebToEpub removed from the store.  However, it's possible to unscramble text AFTER the pages have been downloaded using other tools.  e.g. [EpubEditor](https://github.com/dteviot/WebToEpub/issues/1670#issuecomment-2651776193)
+
+# Request to remove unwanted text ("junk") from chapters in downloaded epubs
+
+In general, when the "junk" has obvious CSS markings, WebToEpub will remove the junk.  Unfortunately, when there are no obvious CSS markings I am reluctant to do this.  Because, it would be telling WebToEpub to remove any text that matches the CSS markings. Which might not always be what is wanted. That is, it's possible:
+1. The site will change the signature, so it won't always remove the desired element, or
+2. There might be text on some pages with the CSS marking that IS wanted.
+
+I recommend using https://github.com/dteviot/EpubEditor to remove this sort of unwanted text from the epub once it has been created by WebToEpub.
+
+# Request to remove "watermarks" from chapters in downloaded epubs
+
+Unfortunately, watermarks are frequently embedded in the raw content from the site, and they're not marked in a way that would make it easy to identify and remove. There's also legal problems for WebToEpub to remove watermarks. Basically, if WebToEpub was to do that, it's potentially a violation of Google's Terms of Service, and could get WebToPub removed from the Google store. So, I recommend removing the watermarks as a post-processing step after creating the epub.
+
+Side Note: Identifying the watermarks (and removing them) seems like a job that a LLM might be good at. So, you could try talking to ChatGPT and see if it can help.
+
+# Notes on how to work around debugger detection.
+
+Refer 
+* https://github.com/dteviot/WebToEpub/issues/1423#issuecomment-2294804096
+* https://medium.com/@theroccob/never-pause-here-undoing-breakpoints-in-chrome-devtools-97e64cd06086
