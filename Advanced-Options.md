@@ -98,12 +98,6 @@ Add a Chapter with links to all other Chapter. You have to close the WebToEpub t
 
 not sure
 
-## Max web pages to fetch simultaneously
-
-Limits the simultaniously requested Web pages.
-
-Intendet use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](#Manual-ThrottleDelay-per-chapter) and [Max web pages to fetch simultaneously](#Max-web-pages-to-fetch-simultaneously).
-
 ## Skip chapters that return HTTP 404 error
 
 If a Chapter returns HTTP 404 it is skiped. [More information about HTTP 404.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
