@@ -70,7 +70,6 @@ Intended use: You have an EPUB file created with WebToEpub which contains Chapte
 1. [Upload Epub](#upload-epub) with the Chapters 1-100
 2. Click on "Add Chapter from different EPUB" and choose the EPUB file with the chapters 101-200.
 3. Click on [Download EPUB](#download-epub) and Download the EPUB with Chapter 1-200.
-4. If you want to keep the EPUB in the Library don forget the steps from [Upload Epub](#upload-epub) which set the reading List to the right Chapter.
 
 ## Edit Metadata
 
