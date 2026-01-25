@@ -160,6 +160,7 @@ ToDo - include special case of EPUB that has multiple sites with different forma
 |ToC requires REST call(s) to list all chapters|[NovelsectParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/NovelsectParser.js)|
 |ToC across multiple HTML pages|AsianHobbyist, Novelfull, Shinsori, ZenithNovels|
 |Assemble chapter content from JSON|[NovelsectParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/NovelsectParser.js)|
+|Find list ToC page link in pagination list|[EmpirenovelParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/EmpirenovelParser.js)|
 
 # Support latest Firefox for Android
 
