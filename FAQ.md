@@ -179,6 +179,7 @@ The NovelUpdate site owners have told me not to do this. So, sorry, I can’t do
 # Request to decrypt/descramble text for sites (e.g. [ChrysanthemumGarden](https://chrysanthemumgarden.com/), Dragontea ink)
 
 Sorry, doing that would violate Googles Term's of Use and have WebToEpub removed from the store.  However, it's possible to unscramble text AFTER the pages have been downloaded using other tools.  e.g. [EpubEditor](https://github.com/dteviot/WebToEpub/issues/1670#issuecomment-2651776193)
+See the FictioneerParser for an example.  And the LilyOnTheValley script for EpubEditor.
 
 # Request to remove unwanted text ("junk") from chapters in downloaded epubs
 
