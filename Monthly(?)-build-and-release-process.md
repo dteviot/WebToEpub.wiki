@@ -60,3 +60,30 @@ Than run the following command and change XXX to the name returned by "adb devic
 WebToEpub is now loaded on the Firefox-Android browser and can be used.
 
 In Firefox (Not Firefox-Android) and go to "about:debugging" and click Inspect on WebToEpub to debug problems. 
+
+# Notes to include with Submission to Mozilla for Reviewer
+
+This warning is false positive, we're explicitly checking to see if running on Firefox
+js/Util.js line 48 column 29
+
+This warning is false positive, text is sanitized in line 792
+js/parsers/FictionreadParser.js line 811 column 9
+
+This is also a false positive.  Text is sanitized in line 396
+js/parsers/NullTranslation.js line 389 column 13
+
+This one's the sanitizer library
+dompurify/dist/purify.min.js line 2 column 20006
+
+Code used to build WebToEpub is https://github.com/dteviot/WebToEpub
+Instructions for building are at https://github.com/dteviot/WebToEpub#from-source-developers
+There are 2 x 3rd party libraries used by WebToEpub
+* zip.js
+* DOMPurify
+
+Both of these are obtained from NPM, using the pacakge.json file https://github.com/dteviot/WebToEpub/blob/53ac71eefa4414d5669f1f24b94c95e289a5d769/package.json
+From the scripts section of the package file, you can see that the specific builds of the two libraries used are:
+    @zip.js/zip.js/dist/zip-no-worker.min.js
+    dompurify/dist/purify.min.js
+    
+Also, snapshot of the files at the time of build can be found at https://github.com/dteviot/WebToEpub/releases/tag/1.0.14.0
