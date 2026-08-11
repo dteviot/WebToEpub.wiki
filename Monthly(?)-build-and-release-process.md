@@ -9,8 +9,7 @@ See https://github.com/dteviot/WebToEpub/issues/1410 for more details
 *    WebToEpub?.?.?.?.Chrome.zip => WebToEpub?.?.?.?.zip
 *    WebToEpub1.0.1.0.Firefox.zip => WebToEpub?.?.?.?.xpi
 6. Post respective files to Post to Google and Mozilla.
-7. Wait for confirmation email that Mozilla has updated store.
-8. Notify and close issues in GitHub that are now done.
+7. Notify and close issues in GitHub that are now done.
 
 ## Notes
 1. Try to release on last weekend of each month
