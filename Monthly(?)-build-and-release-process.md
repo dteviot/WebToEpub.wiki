@@ -34,7 +34,7 @@ There are two 3rd party libraries used by WebToEpub
 * zip.js
 * DOMPurify
 
-Both of these are obtained from NPM, using the pacakge.json file https://github.com/dteviot/WebToEpub/blob/53ac71eefa4414d5669f1f24b94c95e289a5d769/package.json
+Both of these are obtained from NPM, using the pacakge.json file https://github.com/dteviot/WebToEpub/blob/1.0.14.0/package.json
 
 From the scripts section of the package file, you can see that the specific builds of the two libraries used are:
 * @zip.js/zip.js/dist/zip-no-worker.min.js
