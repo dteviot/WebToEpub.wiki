@@ -1,7 +1,7 @@
 ## Additional Metadata URL
 
 WebToEpub can load Metadata e.g. Tags and Description from novelupdates.com or wlnupdates.com.
-To use this feature paste the URL wich holds the information from novelupdates.com or wlnupdates.com in the input field and click "Load Additional Metadata".
+To use this feature paste the URL which holds the information from novelupdates.com or wlnupdates.com in the input field and click "Load Additional Metadata".
 
 ## no Additional Metadata
 
@@ -46,7 +46,7 @@ Excludes images from the EPUB.
 
 ## Include URL of images
 
-Preserves the URL from wich the image was downloaded in the EPUBs metadata.
+Preserves the URL from which the image was downloaded in the EPUBs metadata.
 
 ## Use \<svg\> for images
 
@@ -78,9 +78,13 @@ If checked writes error messages to file
 
 Create an EPUB in the EPUB 3 format
 
-## Use full titel as file name
+## Use full title as file name
 
-If checked filename is full titel with "_" as " ".
+If checked filename is full title with "_" as " ".
+
+## Remove illegal characters from filename on download
+
+Remove windows illegal filename characters (`~/?<>\\:*|\"`) from a filename instead of defaulting to `IllegalFileName`when downloading an Epub.
 
 ## Overwrite existing EPUB file with same name
 
@@ -100,7 +104,13 @@ not sure
 
 ## Skip chapters that return HTTP 404 error
 
-If a Chapter returns HTTP 404 it is skiped. [More information about HTTP 404.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+If a Chapter returns HTTP 404 it is skipped. [More information about HTTP 404.](https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/404)
+
+## Treat 'no content found error' as 'HTTP 403 error'.
+
+When WebToEpub cannot find the content of a chapter, treat the error as an `HTTP 403 error` allowing the user to retry and resume downloading after clearing the Challenge Page (Cloudflare, Captcha, etc...) instead of failing and stopping the download.
+
+_Dev Note: Some Parser might not be compatible with this functionality, see function `fetchChapter`, `isCustomError` and `setCustomErrorResponse` in the selected parser._
 
 ## Max chapters per EPUB
 
@@ -110,17 +120,17 @@ Limits the Chapter Count from the EPUB.
 
 Example if "3 Secs/Chapter" is selected WebToEpub requests the next "Chapter" 3 seconds after it downloaded the previous. Chapter is in this context the number which is selected on the option [Max web pages to fetch simultaneously](#Max-web-pages-to-fetch-simultaneously).
 
-Intendet use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](#Manual-ThrottleDelay-per-chapter) and [Max web pages to fetch simultaneously](#Max-web-pages-to-fetch-simultaneously).
+Intended use: Some Websites have a limit on how many requests are allowed in a certain period of time. To prevent get banned/ time outed from Websites you can use [Manual Throttle|Delay per chapter](#Manual-ThrottleDelay-per-chapter) and [Max web pages to fetch simultaneously](#Max-web-pages-to-fetch-simultaneously).
 
 ## Include in Reading List
 
 If checked the progress of a story is saved.
 
-Example: A Story contains 10 Chapter and is downloaded. A week later the Story contains 20 Chapter if you klick on WebToEpub and [Include in Reading List](#Include-in-Reading-List) was checked only the 10 new Chapter are checked and get downloaded.
+Example: A Story contains 10 Chapter and is downloaded. A week later the Story contains 20 Chapter if you click on WebToEpub and [Include in Reading List](#Include-in-Reading-List) was checked only the 10 new Chapter are checked and get downloaded.
 
 ## View Reading List
 
-Shows which URLs have [Include in Reading List](#Include-in-Reading-List) active. With "Remove" the progress for the specific link can be deletet and [Include in Reading List](#Include-in-Reading-List) gets deactivated for this URL.
+Shows which URLs have [Include in Reading List](#Include-in-Reading-List) active. With "Remove" the progress for the specific link can be deleted and [Include in Reading List](#Include-in-Reading-List) gets deactivated for this URL.
 
 ## Developer Stuff
 
@@ -128,8 +138,8 @@ Developer Stuff.
 
 ## Write Options to file
 
-Saves the configured Options to a json file.
+Saves the configured Options to a JSON file.
 
 ## Read Options from file
 
-Loads the Otions file wich got created with [Write Options to file](#Write-Options-to-file).
+Loads the Options file which got created with [Write Options to file](#Write-Options-to-file).
