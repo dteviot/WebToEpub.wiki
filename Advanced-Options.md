@@ -64,7 +64,21 @@ e.g. picture...
 
 ## Reset
 
-not sure
+Reset the values of most text input field to ` `.
+
+Including: 
+- Starting URL
+- Title
+- Author
+- Language
+- Filename
+- Cover Image URL
+- Tags
+- Epub description
+- Publisher
+- Published
+- Manually Selected Parser
+- List of Chapter Urls
 
 ## Don't popup 'SaveAs' dialog when save Epub
 
@@ -76,11 +90,11 @@ If checked writes error messages to file
 
 ## Create EPUB 3
 
-Create an EPUB in the EPUB 3 format
+Create an EPUB as EPUB 3 format instead of EPUB 2.
 
 ## Use full title as file name
 
-If checked filename is full title with "_" as " ".
+If checked, use the full title of the epub as filename where `_` are changed to space ` `.
 
 ## Remove illegal characters from filename on download
 
