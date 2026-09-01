@@ -114,7 +114,9 @@ Add a Chapter with links to all other Chapter. You have to close the WebToEpub t
 
 ## Automatic parser select includes Baka-Tsuki Series Page Parser
 
-not sure
+When checked, WebToEpub will make a “best guess” at which of the two Baka-Tsuki parsers it should use between the "Full Text" or "Series" parser for the currently selected Baka-Tsuki web page.
+
+[Using Baka Tsuki Series Page Parser](https://github.com/dteviot/WebToEpub/wiki/FAQ#using-baka-tsuki-series-page-parser)
 
 ## Skip chapters that return HTTP 404 error
 
