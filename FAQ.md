@@ -163,6 +163,57 @@ ToDo - include special case of EPUB that has multiple sites with different forma
 |Find list ToC page link in pagination list|[EmpirenovelParser.js](https://github.com/dteviot/WebToEpub/blob/ExperimentalTabMode/plugin/js/parsers/EmpirenovelParser.js)|
 |Chapter might not be downloadeable (e.g. paid)|Set isIncludeable to false|
 
+# Using the ChapterTabLoader
+
+This parser opens each chapter in a new tab and then extracts the content from the tab.  This is useful for 
+sites that use client side rendering to convert the content into a viewable form before displaying.
+
+Uses two classes, `ChapterTabLoader` and `ChapterTabLoaderBrowserAdapter`, See `LunarxParser` for example of use.
+
+`ChapterTabLoader` serves as the entry point to handling loading chapters in tabs. It's meant to be constructed and saved as a class variable. The constructor accepts a `ChapterTabLoaderBrowserAdapter`, which serves as a port for browser adapters. By default, the constructor can be left empty and it chooses an adapter itself, using either chromium (manifest v3) or firefox (manifest v2).
+
+Inside `fetchChapter`, one would call `openChapterInTab` using the loader saved as a class variable. All the various options are documented.
+
+
+The Loader can suit a variety of different use-cases. It can also accept an arrow function to inject into the tab for custom script behavior.
+
+The most basic usage for tab loading is quite easy to call now with defaults that can be changed when needed.
+```js
+// Waits 1 second before capture, with a timeout of 5 seconds.
+async fetchChapter(url) {
+    const document = await this.tabLoader.openChapterInTab(newURL(url));
+    const chapterHtml = document.querySelector(CONTENT_SELECTOR)
+        .innerHTML;
+    const chapter = Parser.makeEmptyDocForContent(url);
+    util.moveChildElements(
+        util.sanitize(chapterHtml).body,
+        chapter.content,
+    );
+    return chapter.dom;
+}
+
+findContent(dom) {
+    return Parser.findConstructedContent(dom);
+}
+```
+
+Example of injecting your own script from `LunarxParser`:
+```js
+// Makes the tab active so the site starts loading
+// Script adds an observer that signals when the site load is done
+// Passes the selector to the script for the observer to watch
+const document = await this.tabLoader.openChapterInTab(new URL(url), {
+    timeoutMs: LUNARX_CONTENT_TIMEOUT_MS,
+    makeTabActive: true,
+    customCaptureScript: {
+        script: this.waitForChapterHtml,
+        args: {
+            selector: LUNARX_CONTENT_SELECTOR,
+        },
+    },
+});
+```
+
 
 # Support latest Firefox for Android
 
